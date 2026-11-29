@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "cat_deterrent")(type "KiCad")(uri "${KIPRJMOD}/lib/cat_deterrent.kicad_sym")(options "")(descr "Project-specific symbols (IRLR540N DPAK)"))
+)
