@@ -67,7 +67,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "6205c81b-9a1d-43dc-927c-bd790a5920f5")
-		(property "Sheetname" "Pan"
+		(property "Sheetname" "Pan_Control"
 			(at 177.8 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -113,7 +113,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "84a0b107-b14a-4173-ab72-3d3123e6799f")
-		(property "Sheetname" "USBC"
+		(property "Sheetname" "Power"
 			(at 86.36 32.3084 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -139,52 +139,6 @@
 			(project "main-board"
 				(path "/100ebe8f-9903-41f4-8650-4a6d55748e85"
 					(page "4")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 127 30.48)
-		(size 24.13 12.7)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "b179956a-e1b7-4905-9113-be2777e66e51")
-		(property "Sheetname" "5V_Supply"
-			(at 127 29.7684 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "5v-supply.kicad_sch"
-			(at 127 43.7646 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "main-board"
-				(path "/100ebe8f-9903-41f4-8650-4a6d55748e85"
-					(page "3")
 				)
 			)
 		)
@@ -277,52 +231,6 @@
 			(project "main-board"
 				(path "/100ebe8f-9903-41f4-8650-4a6d55748e85"
 					(page "6")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 149.86 128.27)
-		(size 21.59 11.43)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "e789906e-90ad-409a-bd24-e504331b3f19")
-		(property "Sheetname" "Wifi"
-			(at 149.86 127.5584 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "wifi.kicad_sch"
-			(at 149.86 140.2846 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "main-board"
-				(path "/100ebe8f-9903-41f4-8650-4a6d55748e85"
-					(page "8")
 				)
 			)
 		)
