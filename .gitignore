@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+
+/hardware/main-board/.history
+hardware/main-board/~main-board.kicad_pro.lck

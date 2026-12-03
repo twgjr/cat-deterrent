@@ -5,9 +5,89 @@
 	(uuid "100ebe8f-9903-41f4-8650-4a6d55748e85")
 	(paper "A4")
 	(lib_symbols)
+	(wire
+		(pts
+			(xy 149.86 109.22) (xy 171.45 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0826124d-2f31-411c-a183-a94dddfca4d2")
+	)
+	(bus
+		(pts
+			(xy 149.86 100.33) (xy 171.45 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0db19ac9-16f5-4cfb-b438-164d02da2b55")
+	)
+	(wire
+		(pts
+			(xy 149.86 106.68) (xy 171.45 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1891acaf-1608-470c-b07b-b8fcff7c283a")
+	)
+	(wire
+		(pts
+			(xy 149.86 116.84) (xy 171.45 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3051e6c7-d04f-46e6-b5da-2da6e77b8ddf")
+	)
+	(wire
+		(pts
+			(xy 149.86 124.46) (xy 171.45 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67951163-8521-4983-a8d4-601c63124392")
+	)
+	(wire
+		(pts
+			(xy 149.86 104.14) (xy 171.45 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6dca3923-abae-49a8-bfac-3bb217b1139b")
+	)
+	(wire
+		(pts
+			(xy 149.86 121.92) (xy 171.45 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f9b32ec-49df-40e2-988b-a1010f64ab24")
+	)
+	(wire
+		(pts
+			(xy 149.86 114.3) (xy 171.45 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6beb1bd-7347-4ac0-90e1-28981e2a71ac")
+	)
 	(sheet
-		(at 81.28 62.23)
-		(size 17.78 8.89)
+		(at 114.3 97.79)
+		(size 35.56 31.75)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -22,7 +102,7 @@
 		)
 		(uuid "14b14a21-7a4c-4a91-a429-6364d9c5f435")
 		(property "Sheetname" "Microcontroller"
-			(at 81.28 61.5184 0)
+			(at 114.3 97.0784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33,7 +113,7 @@
 			)
 		)
 		(property "Sheetfile" "microntroller.kicad_sch"
-			(at 81.28 71.7046 0)
+			(at 114.3 130.1246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41,6 +121,86 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "CAM_DBUS" input
+			(at 149.86 100.33 0)
+			(uuid "e2e9bbcf-be23-4f8f-ad5c-398e9d351cde")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAM_HSYNC" input
+			(at 149.86 106.68 0)
+			(uuid "58022529-a5c1-42e3-b0e2-93760c4f5a34")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAM_PIXCLK" input
+			(at 149.86 109.22 0)
+			(uuid "a9e8c419-1bb2-4d82-ad62-866d0576b616")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAM_PWDN" input
+			(at 149.86 114.3 0)
+			(uuid "052e823d-2556-46a8-abfd-90b062bc8e29")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAM_RESET" input
+			(at 149.86 116.84 0)
+			(uuid "a51ac686-f6cf-47d0-8072-e9e84ccfe0ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAM_VSYNC" input
+			(at 149.86 104.14 0)
+			(uuid "45c32e75-db2e-48b6-828d-faef3e1790e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C_SCL_CAM" input
+			(at 149.86 121.92 0)
+			(uuid "6029dc7a-d043-4aae-89d5-2a71ae59b1df")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C_SDA_CAM" input
+			(at 149.86 124.46 0)
+			(uuid "7bc0470a-d18f-458a-b924-aedfc8866c61")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -98,7 +258,7 @@
 		)
 	)
 	(sheet
-		(at 86.36 33.02)
+		(at 129.54 52.07)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -114,7 +274,7 @@
 		)
 		(uuid "84a0b107-b14a-4173-ab72-3d3123e6799f")
 		(property "Sheetname" "Power"
-			(at 86.36 32.3084 0)
+			(at 129.54 51.3584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -125,7 +285,7 @@
 			)
 		)
 		(property "Sheetfile" "usbc.kicad_sch"
-			(at 86.36 37.4146 0)
+			(at 129.54 56.4646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -144,8 +304,8 @@
 		)
 	)
 	(sheet
-		(at 171.45 104.14)
-		(size 12.7 3.81)
+		(at 171.45 96.52)
+		(size 20.32 33.02)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -160,7 +320,7 @@
 		)
 		(uuid "c3eb7585-1917-4a38-81bc-66ebd6758111")
 		(property "Sheetname" "Camera"
-			(at 171.45 103.4284 0)
+			(at 171.45 95.8084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -171,7 +331,7 @@
 			)
 		)
 		(property "Sheetfile" "camera.kicad_sch"
-			(at 171.45 108.5346 0)
+			(at 171.45 130.1246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -179,6 +339,86 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "CAM_DBUS" input
+			(at 171.45 100.33 180)
+			(uuid "ccc0f27f-52b3-4336-ab97-87705b737db5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAM_HSYNC" input
+			(at 171.45 106.68 180)
+			(uuid "eec3422a-cf65-483a-a9e7-1aa47d1b5377")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAM_PIXCLK" input
+			(at 171.45 109.22 180)
+			(uuid "bc36b71e-b58f-442d-b134-64e48020d1ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAM_PWDN" input
+			(at 171.45 114.3 180)
+			(uuid "69c9ba59-90ec-4382-9386-57d5fec5480d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAM_RESET" input
+			(at 171.45 116.84 180)
+			(uuid "7cc63c40-189e-4d76-a862-c446d02b0849")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAM_VSYNC" input
+			(at 171.45 104.14 180)
+			(uuid "025f9ced-2bec-405e-ba56-0d6d68f2b333")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SCL_CAM" input
+			(at 171.45 121.92 180)
+			(uuid "990374d6-145e-4b62-88d8-77b724a45da5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SDA_CAM" input
+			(at 171.45 124.46 180)
+			(uuid "7a582c00-e3da-4116-b8fc-96bb273b77b5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -190,7 +430,7 @@
 		)
 	)
 	(sheet
-		(at 114.3 95.25)
+		(at 138.43 69.85)
 		(size 25.4 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -206,7 +446,7 @@
 		)
 		(uuid "de757f6e-99ff-4ec6-8f1b-978e1033a297")
 		(property "Sheetname" "PIR1"
-			(at 114.3 94.5384 0)
+			(at 138.43 69.1384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -217,7 +457,7 @@
 			)
 		)
 		(property "Sheetfile" "pir.kicad_sch"
-			(at 114.3 108.5346 0)
+			(at 138.43 83.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
